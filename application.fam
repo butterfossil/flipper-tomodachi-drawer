@@ -1,0 +1,13 @@
+App(
+    appid="tomodachi_drawer",
+    name="Tomodachi Drawer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="switch_pad_app",
+    requires=["gui", "dialogs", "storage", "notification"],
+    sources=["switch_pad.c", "switch_pad_usb.c", "switch_pad_tdld.c", "switch_pad_config.c"],
+    stack_size=4 * 1024,
+    fap_category="USB",
+    fap_author="butterfossil",
+    fap_version="0.3",
+    fap_description="Play back TomodachiDrawer .tdld files as a wired Nintendo Switch controller (HORI Pokken class). Load files from /ext/apps_data/tomodachi_drawer/, configurable playback speed, pause/resume/reset.",
+)
